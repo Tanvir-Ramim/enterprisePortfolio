@@ -1,0 +1,6 @@
+@media print {
+  .actual-invoice {
+    display: block;
+    /* Additional styling for printing */
+  }
+}
